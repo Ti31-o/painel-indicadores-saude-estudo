@@ -17,8 +17,14 @@ nenhum dado real de saúde, nenhum dado de empresa.
   `dim_prestadores`, `dim_procedimentos` (e `dim_calendario` no guia de Power BI).
 - **Power BI** (`guia-power-bi.md`): roteiro completo — importação, relacionamentos, medidas
   DAX (`CALCULATE`, `DATEADD`, `SAMEPERIODLASTYEAR`, `RANKX`, `DIVIDE`) e visuais.
-- **Excel avançado** (`guia-excel.md`): Tabela Dinâmica, SOMASES/CONT.SES, ÍNDICE+CORRESP,
-  XLOOKUP, formatação condicional e validação de dados, com fórmulas usando as colunas reais.
+- **Excel avançado** (`guia-excel.md` + `planilha-indicadores-saude.xlsx`): planilha de
+  prática incluída neste repositório, montada sobre os mesmos dados fictícios — aba
+  `Resumo` com lista suspensa de mês (validação de dados), SOMASES/CONT.SES/MÉDIASES,
+  resumo mensal com variação, custo por procedimento com ÍNDICE+CORRESP sobre a fato,
+  tabelas estruturadas (`tb_atendimentos` e dimensões), formatação condicional e
+  validação. Os totais conferem com `resultados/kpis.md` (custo fictício do ano
+  R$ 2.892.718,91; custo por beneficiário R$ 4.821,20). O guia explica cada técnica,
+  incluindo Tabela Dinâmica e XLOOKUP.
 
 ## Como executar
 ```bash
@@ -36,6 +42,7 @@ executar_sql.py     executa as consultas e salva os resultados
 analise_kpis.py     KPIs com pandas
 guia-power-bi.md    passo a passo + DAX para montar o painel
 guia-excel.md       técnicas de Excel avançado com fórmulas
+planilha-indicadores-saude.xlsx  planilha de prática (Resumo + fato + dimensões)
 dados/              CSVs gerados (fato + dimensões)
 resultados/         saídas das consultas e dos KPIs
 ```
@@ -64,7 +71,8 @@ resultados/         saídas das consultas e dos KPIs
 - Dados **fictícios**; indicadores (inclusive a sinistralidade) são simulados para estudo.
 - **Nenhum `.pbix` foi criado** — o Power BI entra como guia passo a passo para construir
   no Power BI Desktop gratuito e conferir contra `resultados/kpis.md`.
-- **Nenhuma planilha `.xlsx` foi gerada** — o Excel entra como guia de técnicas e fórmulas.
+- **A planilha `.xlsx` incluída é prática de estudo** sobre dados fictícios — demonstra
+  as fórmulas e recursos acima, não é relatório entregue em ambiente profissional.
 - Sem conta Databricks/MicroStrategy; esses itens são notas de equivalência conceitual.
 - É projeto de estudo de quem busca a primeira oportunidade em dados — não é experiência
   profissional nem trabalho entregue para cliente.

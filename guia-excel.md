@@ -1,7 +1,12 @@
 # Guia Excel avançado — técnicas aplicadas a este conjunto de dados
 
 > Guia de estudo: as fórmulas abaixo usam os nomes reais das colunas dos CSVs em `dados/`.
-> Abra `fato_atendimentos.csv` no Excel e salve como `.xlsx`. Suponha a fato na aba
+> A planilha de prática **`planilha-indicadores-saude.xlsx`** já vem montada neste
+> repositório (abas `Resumo`, `fato_atendimentos` e as três dimensões, com tabelas
+> estruturadas, validação de dados, formatação condicional e fórmulas
+> SOMASES/CONT.SES/MÉDIASES e ÍNDICE+CORRESP) — abra e confira as fórmulas nas células.
+> Para reproduzir do zero, abra `fato_atendimentos.csv` no Excel e salve como `.xlsx`.
+> Suponha a fato na aba
 > `fato_atendimentos`, com colunas: A `id_atendimento`, B `data_atendimento`, C `ano_mes`,
 > D `id_beneficiario`, E `id_prestador`, F `id_procedimento`, G `quantidade`, H `valor`
 > (6.000 linhas de dados: linhas 2 a 6001). Importe as dimensões em abas próprias
@@ -68,5 +73,7 @@ Numa célula de parâmetro (ex.: mês de análise), **Dados → Validação de D
 ```
 
 ## Limites honestos
-Guia de estudo com fórmulas prontas para praticar; nenhuma planilha `.xlsx` foi gerada aqui.
-Montar a planilha seguindo o guia é o exercício de Excel avançado.
+Planilha de prática de estudo incluída (`planilha-indicadores-saude.xlsx`), sobre dados
+100% fictícios, com os totais conferindo com `resultados/kpis.md`. É exercício de Excel
+avançado de quem busca a primeira oportunidade em dados — não é experiência profissional
+nem relatório entregue para cliente. O Power BI continua só como guia, sem `.pbix`.
