@@ -1,0 +1,16 @@
+id_beneficiario,plano,faixa_etaria,atendimentos,custo_total,posicao_no_plano
+398,Completo,46-60,15,28013.08,1
+434,Completo,19-30,11,19079.41,2
+415,Completo,0-18,11,18170.94,3
+432,Completo,0-18,7,18034.68,4
+504,Completo,46-60,16,16501.76,5
+265,Essencial,0-18,12,25364.79,1
+564,Essencial,31-45,15,22851.57,2
+201,Essencial,61+,12,20064.16,3
+296,Essencial,46-60,12,18997.3,4
+465,Essencial,61+,17,17681.62,5
+231,Premium,31-45,12,25271.47,1
+496,Premium,31-45,12,23916.9,2
+384,Premium,19-30,14,20931.87,3
+346,Premium,31-45,18,16443.74,4
+1,Premium,0-18,15,16382.42,5

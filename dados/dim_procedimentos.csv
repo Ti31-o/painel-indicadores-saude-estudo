@@ -1,0 +1,11 @@
+id_procedimento,nome_procedimento,valor_minimo,valor_maximo
+1,Consulta ambulatorial,120,350
+2,Exame laboratorial,40,280
+3,Raio-X,90,320
+4,Ultrassonografia,180,650
+5,Ressonância magnética,700,1800
+6,Fisioterapia (sessão),80,200
+7,Internação clínica (diária),900,2500
+8,Cirurgia eletiva,3500,12000
+9,Atendimento de urgência,250,900
+10,Terapia ocupacional,90,220

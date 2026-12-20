@@ -1,0 +1,41 @@
+id_prestador,nome_prestador,especialidade,cidade,tipo
+1,Prestador Fictício 01,Ginecologia,Nova Iguaçu,Consultório
+2,Prestador Fictício 02,Oftalmologia,Niterói,Clínica
+3,Prestador Fictício 03,Psiquiatria,Duque de Caxias,Clínica
+4,Prestador Fictício 04,Ginecologia,Niterói,Hospital
+5,Prestador Fictício 05,Clínica Médica,Nova Iguaçu,Hospital
+6,Prestador Fictício 06,Pediatria,Niterói,Hospital
+7,Prestador Fictício 07,Cardiologia,São Gonçalo,Hospital
+8,Prestador Fictício 08,Psiquiatria,São Gonçalo,Hospital
+9,Prestador Fictício 09,Pediatria,Rio de Janeiro,Consultório
+10,Prestador Fictício 10,Psiquiatria,Niterói,Clínica
+11,Prestador Fictício 11,Clínica Médica,Niterói,Laboratório
+12,Prestador Fictício 12,Pediatria,São Gonçalo,Laboratório
+13,Prestador Fictício 13,Dermatologia,Niterói,Laboratório
+14,Prestador Fictício 14,Ortopedia,São Gonçalo,Clínica
+15,Prestador Fictício 15,Oftalmologia,Duque de Caxias,Laboratório
+16,Prestador Fictício 16,Clínica Médica,São Gonçalo,Clínica
+17,Prestador Fictício 17,Oftalmologia,São Gonçalo,Consultório
+18,Prestador Fictício 18,Clínica Médica,Duque de Caxias,Consultório
+19,Prestador Fictício 19,Dermatologia,Nova Iguaçu,Consultório
+20,Prestador Fictício 20,Ortopedia,Duque de Caxias,Consultório
+21,Prestador Fictício 21,Ortopedia,São Gonçalo,Consultório
+22,Prestador Fictício 22,Pediatria,Niterói,Laboratório
+23,Prestador Fictício 23,Ortopedia,Nova Iguaçu,Hospital
+24,Prestador Fictício 24,Oftalmologia,Nova Iguaçu,Clínica
+25,Prestador Fictício 25,Oftalmologia,Niterói,Laboratório
+26,Prestador Fictício 26,Pediatria,Duque de Caxias,Hospital
+27,Prestador Fictício 27,Psiquiatria,Duque de Caxias,Hospital
+28,Prestador Fictício 28,Pediatria,Rio de Janeiro,Laboratório
+29,Prestador Fictício 29,Oftalmologia,São Gonçalo,Hospital
+30,Prestador Fictício 30,Cardiologia,Niterói,Clínica
+31,Prestador Fictício 31,Psiquiatria,Niterói,Laboratório
+32,Prestador Fictício 32,Ginecologia,Rio de Janeiro,Clínica
+33,Prestador Fictício 33,Pediatria,Rio de Janeiro,Consultório
+34,Prestador Fictício 34,Pediatria,São Gonçalo,Clínica
+35,Prestador Fictício 35,Oftalmologia,Niterói,Laboratório
+36,Prestador Fictício 36,Ginecologia,Nova Iguaçu,Consultório
+37,Prestador Fictício 37,Dermatologia,Duque de Caxias,Laboratório
+38,Prestador Fictício 38,Dermatologia,São Gonçalo,Consultório
+39,Prestador Fictício 39,Psiquiatria,Rio de Janeiro,Consultório
+40,Prestador Fictício 40,Dermatologia,Niterói,Laboratório

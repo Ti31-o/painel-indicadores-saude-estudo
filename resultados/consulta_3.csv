@@ -1,0 +1,11 @@
+nome_procedimento,quantidade,custo_total,posicao
+Cirurgia eletiva,123,975324.73,1
+Consulta ambulatorial,1719,402429.87,2
+Ressonância magnética,238,296983.68,3
+Internação clínica (diária),171,284938.39,4
+Atendimento de urgência,476,275688.41,5
+Exame laboratorial,1471,233810.97,6
+Ultrassonografia,503,202597.46,7
+Raio-X,520,107666.03,8
+Fisioterapia (sessão),472,66064.82,9
+Terapia ocupacional,307,47214.55,10
